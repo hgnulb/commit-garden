@@ -1,11 +1,13 @@
 #!/bin/bash
 set -e
 
+export TZ=Asia/Shanghai
+
 commit_count="${1:-5}"
 branch="${GITHUB_REF_NAME:-$(git branch --show-current)}"
 
 for ((index = 1; index <= commit_count; index++)); do
-  timestamp="$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S')"
+  timestamp="$(date '+%Y-%m-%d %H:%M:%S')"
   printf '%s\n' "${timestamp}" > .activity
   git add -A
   git commit -m "update: ${timestamp}"
