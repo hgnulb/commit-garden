@@ -1,6 +1,6 @@
 USER_NAME ?= hgnulb
 USER_EMAIL ?= hgnulb@163.com
-COMMIT_COUNT ?= 5
+COMMIT_COUNT ?= 10
 
 .PHONY: config push
 
