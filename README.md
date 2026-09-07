@@ -2,8 +2,6 @@
 
 > 通过 GitHub Actions 自动保持贡献图为深绿色。
 
-## 使用
-
 ```bash
 make install               # 安装依赖
 make check                 # 查看当前贡献状态
